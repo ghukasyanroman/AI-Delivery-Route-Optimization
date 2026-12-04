@@ -1,0 +1,22 @@
+{
+  "map_master_seed": 246346,
+  "trial_master_seed": 246347,
+  "maps": 30,
+  "trials_per_map": 10,
+  "rows": 1200,
+  "settings": {
+    "operator": "2-opt",
+    "budget": 80000,
+    "seed": 11,
+    "restarts": 3,
+    "restart_variant": "Steepest HC",
+    "temperature": 28,
+    "cooling": 0.9998,
+    "minimum_temperature": 0.02
+  },
+  "timing": "One warm-up per method and map, followed by separate timed runs.",
+  "python": "3.12.0",
+  "pandas": "2.2.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "elapsed_seconds": 57.58
+}
