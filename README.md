@@ -6,7 +6,7 @@ Roman Ghukasyan, Elen Aydinyan, Levon Hakobyan, and Rafayel Torosyan
 
 We built an interactive lab to compare four local search methods on the same delivery map and starting tour. The app lets you build a map, replay search decisions, compare the routes each method returns, and explore a benchmark of 1,200 recorded runs.
 
-**Public app** — The v2.0 Streamlit Community Cloud link is pending deployment.
+**Live application:** [Delivery Route Optimization Lab](https://ai-dro.streamlit.app/)
 
 ## Problem and search methods
 
